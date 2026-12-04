@@ -1,0 +1,11 @@
+Annotation_ID,File,Class,CVAT_Coordinates,Initial_Confidence,HITL_Audit_Status,QA_Verdict
+1,road_001.jpg,Car,"(50,140) to (220,260)",0.94,Approved,Pass (100% compliant)
+2,road_001.jpg,Pedestrian,"(260,110) to (310,250)",0.88,Approved,Pass (100% compliant)
+3,road_001.jpg,Bus,"(340,60) to (580,270)",0.96,Approved,Pass (100% compliant)
+4,road_002.jpg,Motorcycle,"(70,150) to (180,270)",0.82,Boundary Adjusted & Verified,Pass (100% compliant)
+5,road_002.jpg,Car,"(210,130) to (420,260)",0.92,Approved,Pass (100% compliant)
+6,road_002.jpg,Traffic Signal,"(480,30) to (530,160)",0.91,Approved,Pass (100% compliant)
+7,road_003.jpg,Pedestrian,"(80,120) to (130,260)",0.89,Approved,Pass (100% compliant)
+8,road_003.jpg,Pedestrian,"(150,125) to (200,255)",0.85,Approved,Pass (100% compliant)
+9,road_003.jpg,Car,"(250,140) to (480,270)",0.95,Approved,Pass (100% compliant)
+10,road_003.jpg,Motorcycle,"(510,160) to (590,270)",0.78,Boundary Adjusted & Verified,Pass (100% compliant)

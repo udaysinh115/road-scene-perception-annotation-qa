@@ -1,0 +1,180 @@
+{
+  "info": {
+    "description": "Ango Hub Standard Export",
+    "tool": "Ango Hub / CVAT Multi-Platform"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Car"
+    },
+    {
+      "id": 2,
+      "name": "Pedestrian"
+    },
+    {
+      "id": 3,
+      "name": "Bus"
+    },
+    {
+      "id": 4,
+      "name": "Motorcycle"
+    },
+    {
+      "id": 5,
+      "name": "Traffic Signal"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "road_001.jpg",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "id": 2,
+      "file_name": "road_002.jpg",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "id": 3,
+      "file_name": "road_003.jpg",
+      "width": 640,
+      "height": 320
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        50,
+        140,
+        170,
+        120
+      ],
+      "area": 20400,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        260,
+        110,
+        50,
+        140
+      ],
+      "area": 7000,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        340,
+        60,
+        240,
+        210
+      ],
+      "area": 50400,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 2,
+      "category_id": 4,
+      "bbox": [
+        70,
+        150,
+        110,
+        120
+      ],
+      "area": 13200,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        210,
+        130,
+        210,
+        130
+      ],
+      "area": 27300,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 2,
+      "category_id": 5,
+      "bbox": [
+        480,
+        30,
+        50,
+        130
+      ],
+      "area": 6500,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 3,
+      "category_id": 2,
+      "bbox": [
+        80,
+        120,
+        50,
+        140
+      ],
+      "area": 7000,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 3,
+      "category_id": 2,
+      "bbox": [
+        150,
+        125,
+        50,
+        130
+      ],
+      "area": 6500,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        250,
+        140,
+        230,
+        130
+      ],
+      "area": 29900,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 3,
+      "category_id": 4,
+      "bbox": [
+        510,
+        160,
+        80,
+        110
+      ],
+      "area": 8800,
+      "iscrowd": 0
+    }
+  ]
+}

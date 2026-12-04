@@ -1,0 +1,63 @@
+<?xml version="1.0" ?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>Road Scene Perception CVAT Task</name>
+      <size>3</size>
+      <labels>
+        <label>
+          <name>Car</name>
+        </label>
+        <label>
+          <name>Pedestrian</name>
+        </label>
+        <label>
+          <name>Bus</name>
+        </label>
+        <label>
+          <name>Motorcycle</name>
+        </label>
+        <label>
+          <name>Traffic Signal</name>
+        </label>
+      </labels>
+    </task>
+  </meta>
+  <image id="1" name="road_001.jpg" width="640" height="320">
+    <box label="Car" occluded="0" xtl="50" ytl="140" xbr="220" ybr="260" z_order="0">
+      <attribute name="confidence">0.94</attribute>
+    </box>
+    <box label="Pedestrian" occluded="0" xtl="260" ytl="110" xbr="310" ybr="250" z_order="0">
+      <attribute name="confidence">0.88</attribute>
+    </box>
+    <box label="Bus" occluded="0" xtl="340" ytl="60" xbr="580" ybr="270" z_order="0">
+      <attribute name="confidence">0.96</attribute>
+    </box>
+  </image>
+  <image id="2" name="road_002.jpg" width="640" height="320">
+    <box label="Motorcycle" occluded="0" xtl="70" ytl="150" xbr="180" ybr="270" z_order="0">
+      <attribute name="confidence">0.82</attribute>
+    </box>
+    <box label="Car" occluded="0" xtl="210" ytl="130" xbr="420" ybr="260" z_order="0">
+      <attribute name="confidence">0.92</attribute>
+    </box>
+    <box label="Traffic Signal" occluded="0" xtl="480" ytl="30" xbr="530" ybr="160" z_order="0">
+      <attribute name="confidence">0.91</attribute>
+    </box>
+  </image>
+  <image id="3" name="road_003.jpg" width="640" height="320">
+    <box label="Pedestrian" occluded="0" xtl="80" ytl="120" xbr="130" ybr="260" z_order="0">
+      <attribute name="confidence">0.89</attribute>
+    </box>
+    <box label="Pedestrian" occluded="0" xtl="150" ytl="125" xbr="200" ybr="255" z_order="0">
+      <attribute name="confidence">0.85</attribute>
+    </box>
+    <box label="Car" occluded="0" xtl="250" ytl="140" xbr="480" ybr="270" z_order="0">
+      <attribute name="confidence">0.95</attribute>
+    </box>
+    <box label="Motorcycle" occluded="0" xtl="510" ytl="160" xbr="590" ybr="270" z_order="0">
+      <attribute name="confidence">0.78</attribute>
+    </box>
+  </image>
+</annotations>
